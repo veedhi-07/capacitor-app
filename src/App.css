@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +35,84 @@
   to {
     transform: rotate(360deg);
   }
+} */
+
+/* Welcome Page */
+
+.welcome-content {
+  --background: linear-gradient(135deg, #eaf2ff, #ffffff);
+}
+
+.welcome-container {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.welcome-icon {
+  font-size: 90px;
+  color: #3880ff;
+  margin-bottom: 20px;
+}
+
+.welcome-container h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+}
+
+.welcome-container p {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* Login Page */
+
+.login-container {
+  max-width: 450px;
+  margin: 50px auto;
+}
+
+.login-container h2 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.login-container p {
+  color: #777;
+}
+
+.login-button {
+  margin-top: 30px;
+}
+
+/* Dashboard */
+
+.dashboard-header {
+  padding: 15px 5px;
+}
+
+.dashboard-header h2 {
+  font-weight: 700;
+  font-size: 25px;
+}
+
+ion-card {
+  margin: 15px 0;
+  border-radius: 12px;
+}
+
+ion-card-title {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+ion-card-content {
+  font-size: 14px;
+  line-height: 1.6;
 }
